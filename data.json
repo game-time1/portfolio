@@ -45,19 +45,8 @@
  "contacts": {
   "title": "Давайте создадим что-то особенное",
   "text": "Расскажите о задаче — отвечу в ближайшее время и предложу решение.",
-  "telegram": "@username",
-  "email": "mail@example.com",
-  "socials": [
-   {
-    "id": "c1",
-    "label": "Instagram",
-    "url": "https://instagram.com/"
-   },
-   {
-    "id": "c2",
-    "label": "Behance",
-    "url": "https://behance.net/"
-   }
-  ]
+  "telegram": "@Reklama22810",
+  "email": "klimmironchuk@gmail.com",
+  "socials": []
  }
 }
