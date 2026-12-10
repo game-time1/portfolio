@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>404 — страница не найдена</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(600px 400px at 50% 40%,rgba(212,175,55,.14),transparent 70%),#080808;color:#fff;font:400 16px/1.7 'Manrope',system-ui,sans-serif}
+h1{font:600 clamp(7rem,26vw,14rem)/1 'Cormorant Garamond',Georgia,serif;background:linear-gradient(100deg,#b8921f,#f3dc85 45%,#D4AF37 70%,#a98418);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 30px rgba(212,175,55,.35))}
+p{color:#8f8f8f;margin:6px 0 34px}
+a{display:inline-block;padding:15px 34px;border-radius:999px;background:linear-gradient(120deg,#b8921f,#e6c458 50%,#D4AF37);color:#0a0a0a;font-weight:600;letter-spacing:.06em;text-decoration:none;transition:.35s;box-shadow:0 6px 30px rgba(212,175,55,.25)}
+a:hover{transform:translateY(-3px);box-shadow:0 12px 44px rgba(212,175,55,.45)}
+</style>
+</head>
+<body>
+<div><h1>404</h1><p>Такой страницы не существует. Возможно, она была удалена или адрес введён с ошибкой.</p><a href="/">На главную</a></div>
+<script>
+// Для проектного репозитория (username.github.io/repo/) ведём на корень проекта
+var seg=location.pathname.split('/')[1];if(location.hostname.endsWith('github.io')&&seg&&!/\.html?$/.test(seg)){document.querySelector('a').href='/'+seg+'/'}
+</script>
+</body>
+</html>
